@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Fredi Bengalon Portrait Studio Generator — 9:16 TikTok Edition</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        studio: {
+                            950: '#09090b',
+                            900: '#111116',
+                            850: '#17171f',
+                            800: '#20202b',
+                            700: '#2d2d3a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for Dark Studio Theme */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111116;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2d2d3a;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4f46e5;
+        }
+
+        /* Custom Range Slider */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: #272733;
+            height: 6px;
+            border-radius: 9999px;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 17px;
+            height: 17px;
+            border-radius: 50%;
+            background: #6366f1;
+            border: 2px solid #fff;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(99, 102, 241, 0.55);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+
+        /* Shimmer Loading Animation */
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .animate-shimmer {
+            background: linear-gradient(90deg, #17171f 25%, #252533 50%, #17171f 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.8s infinite;
+        }
+
+        /* Active Preset Button */
+        .preset-btn.active {
+            background-color: rgba(99, 102, 241, 0.22);
+            border-color: rgba(129, 140, 248, 0.75);
+            color: #e0e7ff;
+            box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.25);
+        }
+        .preset-btn:not(.active) {
+            background-color: #17171f;
+            border-color: rgba(63, 63, 70, 0.7);
+            color: #d4d4d8;
+        }
+        .preset-btn:not(.active):hover {
+            background-color: #20202b;
+            border-color: #52525b;
+        }
+
+        /* Ken Burns Preview Animations for Interactive Storytelling */
+        @keyframes kbZoomIn {
+            0% { transform: scale(1) translate(0, 0); }
+            100% { transform: scale(1.18) translate(0, -2%); }
+        }
+        @keyframes kbZoomOut {
+            0% { transform: scale(1.2) translate(0, -2%); }
+            100% { transform: scale(1) translate(0, 0); }
+        }
+        @keyframes kbPanLeft {
+            0% { transform: scale(1.16) translate(3%, 0); }
+            100% { transform: scale(1.16) translate(-3%, 0); }
+        }
+        .kb-zoom-in { animation: kbZoomIn 6s ease-in-out forwards; }
+        .kb-zoom-out { animation: kbZoomOut 6s ease-in-out forwards; }
+        .kb-pan-left { animation: kbPanLeft 6s ease-in-out forwards; }
+    </style>
+</head>
+<body class="bg-studio-950 text-zinc-100 font-sans antialiased min-h-screen flex flex-col selection:bg-indigo-500/30 selection:text-indigo-200">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-studio-950/90 backdrop-blur-md">
+        <div class="max-w-[1640px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 via-violet-500 to-emerald-500 flex items-center justify-center shadow-lg shadow-indigo-500/25">
+                    <i data-lucide="aperture" class="w-5 h-5 text-white"></i>
+                </div>
+                <div>
+                    <h1 class="text-sm sm:text-base font-semibold tracking-tight text-white flex items-center gap-2">
+                        Studio Fredi Bengalon Portrait Studio Generator
+                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40">
+                            PRO 9:16
+                        </span>
+                    </h1>
+                    <p class="text-[11px] text-zinc-400">Wajah Konsisten • Pria Default 28 Thn • Caption AI • Storytelling Video 9:16</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/25">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Siap Generate • Gemini Image
+                </span>
+                <button id="btnResetAll" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-zinc-300 bg-studio-850 hover:bg-studio-800 border border-zinc-700/70 transition">
+                    <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                    <span class="hidden sm:inline">Reset Semua</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notification Toast Container -->
+    <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- Main Workspace: 2 Responsive Columns -->
+    <main class="flex-1 max-w-[1640px] w-full mx-auto px-4 sm:px-6 py-5">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+            <!-- LEFT COLUMN: Organized Control Panel with Tabs -->
+            <section class="lg:col-span-6 xl:col-span-7 flex flex-col gap-4 lg:max-h-[calc(100vh-100px)] lg:overflow-y-auto lg:pr-2 pb-6">
+
+                <!-- Tab Navigation Bar -->
+                <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-1.5 grid grid-cols-5 gap-1 sticky top-0 z-20 shadow-lg">
+                    <button type="button" data-tab="tab-identitas" class="tab-btn active flex items-center justify-center gap-1 py-2 px-1.5 rounded-xl text-[10px] sm:text-xs font-semibold transition bg-indigo-600 text-white shadow">
+                        <i data-lucide="user-check" class="w-3.5 h-3.5 flex-shrink-0"></i>
+                        <span class="truncate">Identitas</span>
+                    </button>
+                    <button type="button" data-tab="tab-gaya" class="tab-btn flex items-center justify-center gap-1 py-2 px-1.5 rounded-xl text-[10px] sm:text-xs font-semibold transition text-zinc-400 hover:text-zinc-100 hover:bg-studio-850">
+                        <i data-lucide="shirt" class="w-3.5 h-3.5 flex-shrink-0"></i>
+                        <span class="truncate">Gaya</span>
+                    </button>
+                    <button type="button" data-tab="tab-kamera" class="tab-btn flex items-center justify-center gap-1 py-2 px-1.5 rounded-xl text-[10px] sm:text-xs font-semibold transition text-zinc-400 hover:text-zinc-100 hover:bg-studio-850">
+                        <i data-lucide="camera" class="w-3.5 h-3.5 flex-shrink-0"></i>
+                        <span class="truncate">Kamera</span>
+                    </button>
+                    <button type="button" data-tab="tab-preset" class="tab-btn flex items-center justify-center gap-1 py-2 px-1.5 rounded-xl text-[10px] sm:text-xs font-semibold transition text-zinc-400 hover:text-zinc-100 hover:bg-studio-850">
+                        <i data-lucide="bookmark" class="w-3.5 h-3.5 flex-shrink-0"></i>
+                        <span class="truncate">Preset</span>
+                    </button>
+                    <button id="tabAnimasiBtn" type="button" data-tab="tab-animasi" class="tab-btn flex items-center justify-center gap-1 py-2 px-1.5 rounded-xl text-[10px] sm:text-xs font-semibold transition text-emerald-400 hover:text-emerald-200 hover:bg-studio-850">
+                        <i data-lucide="clapperboard" class="w-3.5 h-3.5 flex-shrink-0"></i>
+                        <span class="truncate">Animasi</span>
+                    </button>
+                </div>
+
+                <!-- TAB 1: UPLOAD REFERENSI WAJAH, PRODUK & USIA -->
+                <div id="tab-identitas" class="tab-panel flex flex-col gap-4">
+
+                    <!-- 1. Upload Referensi Wajah & Produk -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl">
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-xs font-bold">1</span>
+                                <h2 class="text-sm font-semibold text-white">Referensi Wajah & Produk</h2>
+                            </div>
+                            <span class="text-[11px] text-zinc-400">PNG / JPG / WEBP</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                            <!-- Slot Wajah 1: Pria / Utama -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[11px] font-medium text-zinc-300 flex items-center justify-between">
+                                    <span>Wajah 1 (Pria/Utama)</span>
+                                    <span id="face1Status" class="text-[10px] text-zinc-500">Belum ada</span>
+                                </label>
+                                <div id="face1Dropzone" class="relative group rounded-xl border-2 border-dashed border-zinc-700 hover:border-indigo-500 bg-studio-850/70 transition overflow-hidden aspect-[4/3] flex flex-col items-center justify-center cursor-pointer">
+                                    <input id="face1Input" type="file" accept="image/png, image/jpeg, image/webp" class="hidden">
+                                    <div id="face1Placeholder" class="flex flex-col items-center text-center p-3">
+                                        <div class="w-9 h-9 rounded-full bg-zinc-800 flex items-center justify-center mb-1.5 group-hover:bg-indigo-500/20 transition">
+                                            <i data-lucide="user-plus" class="w-4 h-4 text-zinc-400 group-hover:text-indigo-300"></i>
+                                        </div>
+                                        <p class="text-[11px] font-medium text-zinc-200">Upload Pria/Utama</p>
+                                        <p class="text-[10px] text-zinc-500">Default 28 tahun</p>
+                                    </div>
+                                    <img id="face1Preview" alt="Preview Wajah 1" class="hidden w-full h-full object-cover">
+                                    <div id="face1Actions" class="hidden absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center gap-1.5">
+                                        <button type="button" onclick="triggerUpload('face1Input')" class="px-2 py-1 rounded-lg bg-zinc-100 text-zinc-900 text-[10px] font-semibold">Ganti</button>
+                                        <button type="button" onclick="removeImage('face1')" class="px-2 py-1 rounded-lg bg-rose-600 text-white text-[10px] font-semibold">Hapus</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slot Wajah 2: Wanita / Pasangan -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[11px] font-medium text-zinc-300 flex items-center justify-between">
+                                    <span>Wajah 2 (Pasangan)</span>
+                                    <span id="face2Status" class="text-[10px] text-zinc-500">Opsional</span>
+                                </label>
+                                <div id="face2Dropzone" class="relative group rounded-xl border-2 border-dashed border-zinc-700 hover:border-violet-500 bg-studio-850/70 transition overflow-hidden aspect-[4/3] flex flex-col items-center justify-center cursor-pointer">
+                                    <input id="face2Input" type="file" accept="image/png, image/jpeg, image/webp" class="hidden">
+                                    <div id="face2Placeholder" class="flex flex-col items-center text-center p-3">
+                                        <div class="w-9 h-9 rounded-full bg-zinc-800 flex items-center justify-center mb-1.5 group-hover:bg-violet-500/20 transition">
+                                            <i data-lucide="users" class="w-4 h-4 text-zinc-400 group-hover:text-violet-300"></i>
+                                        </div>
+                                        <p class="text-[11px] font-medium text-zinc-200">Upload Pasangan</p>
+                                        <p class="text-[10px] text-zinc-500">Kosong = foto solo</p>
+                                    </div>
+                                    <img id="face2Preview" alt="Preview Wajah 2" class="hidden w-full h-full object-cover">
+                                    <div id="face2Actions" class="hidden absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center gap-1.5">
+                                        <button type="button" onclick="triggerUpload('face2Input')" class="px-2 py-1 rounded-lg bg-zinc-100 text-zinc-900 text-[10px] font-semibold">Ganti</button>
+                                        <button type="button" onclick="removeImage('face2')" class="px-2 py-1 rounded-lg bg-rose-600 text-white text-[10px] font-semibold">Hapus</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slot Produk / Benda -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[11px] font-medium text-zinc-300 flex items-center justify-between">
+                                    <span>Produk / Benda</span>
+                                    <span id="productStatus" class="text-[10px] text-zinc-500">Opsional</span>
+                                </label>
+                                <div id="productDropzone" class="relative group rounded-xl border-2 border-dashed border-zinc-700 hover:border-emerald-500 bg-studio-850/70 transition overflow-hidden aspect-[4/3] flex flex-col items-center justify-center cursor-pointer">
+                                    <input id="productInput" type="file" accept="image/png, image/jpeg, image/webp" class="hidden">
+                                    <div id="productPlaceholder" class="flex flex-col items-center text-center p-3">
+                                        <div class="w-9 h-9 rounded-full bg-zinc-800 flex items-center justify-center mb-1.5 group-hover:bg-emerald-500/20 transition">
+                                            <i data-lucide="package-plus" class="w-4 h-4 text-zinc-400 group-hover:text-emerald-300"></i>
+                                        </div>
+                                        <p class="text-[11px] font-medium text-zinc-200">Upload Produk</p>
+                                        <p class="text-[10px] text-zinc-500">Baju, botol, tas, dll.</p>
+                                    </div>
+                                    <img id="productPreview" alt="Preview Produk" class="hidden w-full h-full object-cover">
+                                    <div id="productActions" class="hidden absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center gap-1.5">
+                                        <button type="button" onclick="triggerUpload('productInput')" class="px-2 py-1 rounded-lg bg-zinc-100 text-zinc-900 text-[10px] font-semibold">Ganti</button>
+                                        <button type="button" onclick="removeImage('product')" class="px-2 py-1 rounded-lg bg-rose-600 text-white text-[10px] font-semibold">Hapus</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-3.5">
+                            <div class="flex items-center justify-between mb-1">
+                                <label for="productNote" class="text-[11px] font-medium text-zinc-300">Catatan Posisi / Pemakaian Produk</label>
+                                <button type="button" id="btnAutoProductNote" class="text-[10px] text-emerald-400 hover:text-emerald-300 font-medium">Set Otomatis</button>
+                            </div>
+                            <input id="productNote" type="text" placeholder="Otomatis (AI Terbaik) — atau ketik misal: dipegang di tangan kanan menghadap kamera..." class="w-full rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-emerald-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none transition">
+                        </div>
+
+                        <!-- NEW: Upload Referensi Pakaian Pria & Wanita -->
+                        <div class="mt-4 pt-4 border-t border-zinc-800/80">
+                            <div class="flex items-center justify-between mb-2.5">
+                                <span class="text-xs font-semibold text-zinc-200 flex items-center gap-1.5">
+                                    <i data-lucide="shirt" class="w-3.5 h-3.5 text-indigo-400"></i>
+                                    Referensi Pakaian Pria & Wanita (Opsional)
+                                </span>
+                                <span class="text-[10px] text-zinc-500">AI akan memakaikan baju ini</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <!-- Slot Pakaian Pria -->
+                                <div class="flex flex-col gap-1.5">
+                                    <label class="text-[11px] font-medium text-zinc-300 flex items-center justify-between">
+                                        <span>Upload Pakaian Pria</span>
+                                        <span id="outfitManStatus" class="text-[10px] text-zinc-500">Opsional</span>
+                                    </label>
+                                    <div id="outfitManDropzone" class="relative group rounded-xl border-2 border-dashed border-zinc-700 hover:border-indigo-500 bg-studio-850/70 transition overflow-hidden aspect-[16/9] flex flex-col items-center justify-center cursor-pointer">
+                                        <input id="outfitManInput" type="file" accept="image/png, image/jpeg, image/webp" class="hidden">
+                                        <div id="outfitManPlaceholder" class="flex flex-col items-center text-center p-2.5">
+                                            <i data-lucide="shirt" class="w-5 h-5 text-indigo-400 mb-1"></i>
+                                            <p class="text-[11px] font-medium text-zinc-200">Upload Pakaian Pria</p>
+                                            <p class="text-[10px] text-zinc-500">Jas, kemeja, kaos, dll.</p>
+                                        </div>
+                                        <img id="outfitManPreview" alt="Preview Pakaian Pria" class="hidden w-full h-full object-cover">
+                                        <div id="outfitManActions" class="hidden absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center gap-1.5">
+                                            <button type="button" onclick="triggerUpload('outfitManInput')" class="px-2 py-1 rounded-lg bg-zinc-100 text-zinc-900 text-[10px] font-semibold">Ganti</button>
+                                            <button type="button" onclick="removeImage('outfitMan')" class="px-2 py-1 rounded-lg bg-rose-600 text-white text-[10px] font-semibold">Hapus</button>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-1.5 mt-1">
+                                        <input id="outfitManText" type="text" placeholder="Atau ketik pakaian pria (misal: jaket denim biru)..." class="flex-1 min-w-0 rounded-lg bg-studio-850 border border-zinc-700/80 focus:border-indigo-500 px-2.5 py-1.5 text-[11px] text-zinc-100 placeholder-zinc-500 outline-none transition">
+                                        <button id="outfitManAutoBtn" type="button" class="px-2 py-1 rounded-lg bg-indigo-500/20 border border-indigo-500/50 text-indigo-200 text-[10px] font-medium hover:bg-indigo-500/30 transition flex-shrink-0">Otomatis</button>
+                                    </div>
+                                </div>
+
+                                <!-- Slot Pakaian Wanita -->
+                                <div class="flex flex-col gap-1.5">
+                                    <label class="text-[11px] font-medium text-zinc-300 flex items-center justify-between">
+                                        <span>Upload Pakaian Wanita</span>
+                                        <span id="outfitWomanStatus" class="text-[10px] text-zinc-500">Opsional</span>
+                                    </label>
+                                    <div id="outfitWomanDropzone" class="relative group rounded-xl border-2 border-dashed border-zinc-700 hover:border-violet-500 bg-studio-850/70 transition overflow-hidden aspect-[16/9] flex flex-col items-center justify-center cursor-pointer">
+                                        <input id="outfitWomanInput" type="file" accept="image/png, image/jpeg, image/webp" class="hidden">
+                                        <div id="outfitWomanPlaceholder" class="flex flex-col items-center text-center p-2.5">
+                                            <i data-lucide="sparkles" class="w-5 h-5 text-violet-400 mb-1"></i>
+                                            <p class="text-[11px] font-medium text-zinc-200">Upload Pakaian Wanita</p>
+                                            <p class="text-[10px] text-zinc-500">Dress, kebaya, blazer, dll.</p>
+                                        </div>
+                                        <img id="outfitWomanPreview" alt="Preview Pakaian Wanita" class="hidden w-full h-full object-cover">
+                                        <div id="outfitWomanActions" class="hidden absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center gap-1.5">
+                                            <button type="button" onclick="triggerUpload('outfitWomanInput')" class="px-2 py-1 rounded-lg bg-zinc-100 text-zinc-900 text-[10px] font-semibold">Ganti</button>
+                                            <button type="button" onclick="removeImage('outfitWoman')" class="px-2 py-1 rounded-lg bg-rose-600 text-white text-[10px] font-semibold">Hapus</button>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-1.5 mt-1">
+                                        <input id="outfitWomanText" type="text" placeholder="Atau ketik pakaian wanita (misal: jaket jeans & kaos putih)..." class="flex-1 min-w-0 rounded-lg bg-studio-850 border border-zinc-700/80 focus:border-violet-500 px-2.5 py-1.5 text-[11px] text-zinc-100 placeholder-zinc-500 outline-none transition">
+                                        <button id="outfitWomanAutoBtn" type="button" class="px-2 py-1 rounded-lg bg-violet-500/20 border border-violet-500/50 text-violet-200 text-[10px] font-medium hover:bg-violet-500/30 transition flex-shrink-0">Otomatis</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Pengaturan Usia, Kemiripan Wajah & Seed Lock -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl flex flex-col gap-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-lg bg-violet-500/20 text-violet-300 flex items-center justify-center text-xs font-bold">2</span>
+                                <h2 class="text-sm font-semibold text-white">Usia, Kemiripan Wajah & Seed Lock</h2>
+                            </div>
+                        </div>
+
+                        <!-- Target Usia Pria -->
+                        <div class="bg-studio-850/70 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2.5">
+                            <div class="flex items-center justify-between gap-2">
+                                <div>
+                                    <label for="manAgeSlider" class="text-xs font-semibold text-zinc-200">Target Usia Pria</label>
+                                    <p class="text-[10px] text-zinc-400">Default <span id="manAgeLabelText" class="text-indigo-300 font-semibold">28</span> tahun (lebih muda dari foto asli)</p>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <input id="manAgeInput" type="number" min="18" max="80" value="28" class="w-14 text-center rounded-lg bg-studio-900 border border-zinc-700 px-1.5 py-1 text-xs text-zinc-100 outline-none focus:border-indigo-500">
+                                    <button id="manAgeAutoBtn" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium border border-zinc-700 bg-studio-900 text-zinc-300 hover:border-indigo-500 transition">Otomatis</button>
+                                </div>
+                            </div>
+                            <input id="manAgeSlider" type="range" min="18" max="80" value="28" class="w-full">
+                            <div>
+                                <label class="block text-[10px] font-medium text-zinc-400 mb-1.5">Gaya Wajah / Jenggot Pria</label>
+                                <div id="beardOptions" class="flex flex-wrap gap-1.5">
+                                    <button type="button" data-value="clean" class="preset-btn active px-2.5 py-1 rounded-lg text-[11px] font-medium border transition">Wajah Bersih (Tanpa Jenggot)</button>
+                                    <button type="button" data-value="light" class="preset-btn px-2.5 py-1 rounded-lg text-[11px] font-medium border transition">Tipis Rapi</button>
+                                    <button type="button" data-value="natural" class="preset-btn px-2.5 py-1 rounded-lg text-[11px] font-medium border transition">Sesuai Foto Asli</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target Usia Wanita / Pasangan -->
+                        <div class="bg-studio-850/70 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <div>
+                                    <label for="womanAgeSlider" class="text-xs font-semibold text-zinc-200">Target Usia Wanita / Pasangan</label>
+                                    <p id="womanAgeSubtext" class="text-[10px] text-zinc-400">Mode: Otomatis (AI menyesuaikan alami)</p>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <input id="womanAgeInput" type="number" min="5" max="80" value="24" class="w-14 text-center rounded-lg bg-studio-900 border border-zinc-700 px-1.5 py-1 text-xs text-zinc-100 outline-none focus:border-violet-500">
+                                    <button id="womanAgeAutoBtn" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium border border-indigo-500/70 bg-indigo-500/20 text-indigo-200 transition">Otomatis</button>
+                                </div>
+                            </div>
+                            <input id="womanAgeSlider" type="range" min="5" max="80" value="24" class="w-full">
+                        </div>
+
+                        <!-- Face Similarity & Seed Lock -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="bg-studio-850/70 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2">
+                                <div class="flex items-center justify-between">
+                                    <label for="similaritySlider" class="text-[11px] font-semibold text-zinc-200">Face Similarity</label>
+                                    <span id="similarityLabel" class="text-[10px] font-semibold text-emerald-400">Sangat Mirip (95%)</span>
+                                </div>
+                                <input id="similaritySlider" type="range" min="50" max="100" value="95" class="w-full">
+                            </div>
+
+                            <div class="bg-studio-850/70 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2">
+                                <label for="seedInput" class="text-[11px] font-semibold text-zinc-200">Seed Lock (Kunci Gaya)</label>
+                                <div class="flex items-center gap-1.5">
+                                    <input id="seedInput" type="text" placeholder="Otomatis / Acak" class="flex-1 min-w-0 rounded-lg bg-studio-900 border border-zinc-700 px-2.5 py-1 text-[11px] text-zinc-100 placeholder-zinc-500 outline-none focus:border-indigo-500">
+                                    <button id="seedRandomBtn" type="button" title="Acak Seed" class="p-1.5 rounded-lg bg-studio-900 border border-zinc-700 text-zinc-300 hover:border-indigo-500 transition">
+                                        <i data-lucide="dices" class="w-3.5 h-3.5"></i>
+                                    </button>
+                                    <button id="seedLockBtn" type="button" title="Kunci/Buka Seed" class="p-1.5 rounded-lg bg-studio-900 border border-zinc-700 text-zinc-300 hover:border-indigo-500 transition">
+                                        <i id="seedLockIcon" data-lucide="unlock" class="w-3.5 h-3.5"></i>
+                                    </button>
+                                    <button id="seedAutoBtn" type="button" class="px-2 py-1 rounded-lg bg-studio-900 border border-zinc-700 text-[10px] text-zinc-300 hover:border-indigo-500 transition">Auto</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: GAYA, PAKAIAN, LATAR & POSE -->
+                <div id="tab-gaya" class="tab-panel hidden flex-col gap-4">
+
+                    <!-- 3. Setelan & Model Pakaian -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="w-6 h-6 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-xs font-bold">3</span>
+                            <h2 class="text-sm font-semibold text-white">Setelan & Model Pakaian</h2>
+                        </div>
+                        <div id="outfitPresets" class="flex flex-wrap gap-2 mb-3">
+                            <button type="button" data-value="auto" class="preset-btn active px-3 py-1.5 rounded-lg text-xs font-medium border transition">Otomatis (AI Terbaik)</button>
+                            <button type="button" data-value="Elegant formal studio wear, tailored navy blue suit with crisp dark shirt for man, chic off-shoulder pastel sky blue dress for woman" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Jas Studio Elegan</button>
+                            <button type="button" data-value="Clean casual modern shirt, soft light blue linen button-down shirt over crisp white t-shirt, neat neutral trousers" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Kemeja Kasual</button>
+                            <button type="button" data-value="Cozy textured cable-knit sweater in soft dusty blue or lavender paired with warm cream knitted scarf" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Knitwear / Sweater</button>
+                            <button type="button" data-value="Stylish denim streetwear outfit, classic indigo denim jacket over white top with slim jeans" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Denim / Streetwear</button>
+                            <button type="button" data-value="Soft pastel romantic dress and smart minimalist blazer with balanced harmonious tones" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Gaun Pastel</button>
+                        </div>
+                        <input id="outfitCustom" type="text" placeholder="Atau ketik detail pakaian kustom (opsional)..." class="w-full rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-indigo-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none transition">
+                    </div>
+
+                    <!-- 4. Latar Belakang & Suasana -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold">4</span>
+                            <h2 class="text-sm font-semibold text-white">Latar Belakang & Suasana</h2>
+                        </div>
+                        <div id="bgPresets" class="flex flex-wrap gap-2 mb-3">
+                            <button type="button" data-value="auto" class="preset-btn active px-3 py-1.5 rounded-lg text-xs font-medium border transition">Otomatis (AI Terbaik)</button>
+                            <button type="button" data-value="Minimalist portrait studio with warm cream and soft light grey seamless backdrop, clean subtle studio shadows" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Studio Krem Minimalis</button>
+                            <button type="button" data-value="Cozy warm wooden aesthetic cafe next to a large glass window with soft rain bokeh and fresh flowers" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Kafe Estetik</button>
+                            <button type="button" data-value="Serene lakeside park meadow with lush green grass, morning sunlight shimmering on water, soft mountains behind" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Tepi Danau / Taman</button>
+                            <button type="button" data-value="Charming vintage old town street with ochre colonial architecture and blooming bougainvillea flowers" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Kota Tua</button>
+                            <button type="button" data-value="Scenic tree-lined road during golden hour sunset, warm glowing backlight and cinematic bokeh" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Jalanan Sunset / Golden Hour</button>
+                        </div>
+                        <input id="bgCustom" type="text" placeholder="Atau ketik latar & suasana kustom (opsional)..." class="w-full rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-emerald-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none transition">
+                    </div>
+
+                    <!-- 5. Gaya Pose & Ekspresi -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="w-6 h-6 rounded-lg bg-violet-500/20 text-violet-300 flex items-center justify-center text-xs font-bold">5</span>
+                            <h2 class="text-sm font-semibold text-white">Gaya Pose & Ekspresi</h2>
+                        </div>
+                        <div id="posePresets" class="flex flex-wrap gap-2 mb-3">
+                            <button type="button" data-value="auto" class="preset-btn active px-3 py-1.5 rounded-lg text-xs font-medium border transition">Otomatis (AI Terbaik)</button>
+                            <button type="button" data-value="Romantic affectionate close-up studio hug, heads gently leaning together with warm natural smiles" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Pelukan Romantis Studio</button>
+                            <button type="button" data-value="Natural candid smile looking slightly off-camera, relaxed authentic joy" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Candid Senyum</button>
+                            <button type="button" data-value="Direct soft gaze looking warmly into the camera lens, poised confident posture" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Melihat ke Kamera</button>
+                            <button type="button" data-value="Natural candid walking pose outdoors, relaxed dynamic stride with gentle smile" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Berjalan Santai</button>
+                            <button type="button" data-value="Naturally holding and showcasing the featured product toward the camera with a friendly welcoming smile" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Memegang Produk</button>
+                        </div>
+                        <input id="poseCustom" type="text" placeholder="Atau ketik gaya/pose kustom (opsional)..." class="w-full rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-violet-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none transition">
+                    </div>
+                </div>
+
+                <!-- TAB 3: KONTROL KAMERA, PENCAHAYAAN, BATCH & NEGATIVE PROMPT -->
+                <div id="tab-kamera" class="tab-panel hidden flex-col gap-4">
+
+                    <!-- 6. Cinematography -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl flex flex-col gap-4">
+                        <div class="flex items-center gap-2">
+                            <span class="w-6 h-6 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-xs font-bold">6</span>
+                            <h2 class="text-sm font-semibold text-white">Kontrol Kamera & Pencahayaan (Cinematography)</h2>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-300 mb-2">Sudut Kamera (Camera Angle)</label>
+                            <div id="anglePresets" class="flex flex-wrap gap-2">
+                                <button type="button" data-value="auto" class="preset-btn active px-3 py-1.5 rounded-lg text-xs font-medium border transition">Otomatis</button>
+                                <button type="button" data-value="tight close-up portrait framing focusing on faces and shoulders" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Close-up</button>
+                                <button type="button" data-value="half-body medium portrait framing from waist up" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Half-body</button>
+                                <button type="button" data-value="full-body vertical shot showing entire outfit naturally" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Full-body</button>
+                                <button type="button" data-value="natural candid side-profile angle" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Candid / Side Profile</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-300 mb-2">Efek Lensa & Depth of Field</label>
+                            <div id="lensPresets" class="flex flex-wrap gap-2">
+                                <button type="button" data-value="auto" class="preset-btn active px-3 py-1.5 rounded-lg text-xs font-medium border transition">Otomatis</button>
+                                <button type="button" data-value="shot on 85mm f/1.4 lens with creamy soft bokeh background blur and razor-sharp eyes" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Bokeh Lembut (85mm f/1.4)</button>
+                                <button type="button" data-value="shot on 35mm lens with crisp sharp focus across subject and environment" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Tajam Seluruhnya</button>
+                                <button type="button" data-value="authentic Kodak Portra 400 look with ultra-fine natural film grain" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Film Grain Halus</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-300 mb-2">Arah Pencahayaan (Lighting Preset)</label>
+                            <div id="lightingPresets" class="flex flex-wrap gap-2">
+                                <button type="button" data-value="auto" class="preset-btn active px-3 py-1.5 rounded-lg text-xs font-medium border transition">Otomatis</button>
+                                <button type="button" data-value="diffused soft studio softbox lighting, even skin tones, zero harsh shadows" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Soft Studio</button>
+                                <button type="button" data-value="warm golden hour sunlight backlighting creating subtle hair glow" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Golden Hour</button>
+                                <button type="button" data-value="soft natural directional window light from the side" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Window Light</button>
+                                <button type="button" data-value="cinematic Rembrandt studio lighting with gentle dramatic contrast" class="preset-btn px-3 py-1.5 rounded-lg text-xs font-medium border transition">Rembrandt Dramatis</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7. Batch Generate & Negative Prompt -->
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl flex flex-col gap-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold">7</span>
+                                <h2 class="text-sm font-semibold text-white">Mode Batch Generate & Negative Prompt</h2>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-300 mb-2">Jumlah Variasi Sekali Generate</label>
+                            <div id="batchOptions" class="grid grid-cols-3 gap-2.5">
+                                <button type="button" data-value="1" class="preset-btn active py-2 rounded-xl text-xs font-semibold border transition">1 Gambar (Cepat)</button>
+                                <button type="button" data-value="2" class="preset-btn py-2 rounded-xl text-xs font-semibold border transition">2 Pose Variasi</button>
+                                <button type="button" data-value="4" class="preset-btn py-2 rounded-xl text-xs font-semibold border transition">4 Pose (Batch)</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex items-center justify-between mb-1.5">
+                                <label for="negativePrompt" class="text-xs font-medium text-zinc-300">Negative Prompt (Hal yang Dihindari)</label>
+                                <button type="button" id="fillNegativeBtn" class="text-[11px] font-medium text-indigo-400 hover:text-indigo-300">Isi Otomatis</button>
+                            </div>
+                            <textarea id="negativePrompt" rows="2" placeholder="Opsional — misal: blur, distorted face, extra fingers, bad anatomy, cartoon, watermark..." class="w-full rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-indigo-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none resize-none transition"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: SIMPAN PRESET FAVORIT (MY PRESETS) -->
+                <div id="tab-preset" class="tab-panel hidden flex-col gap-4">
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="w-6 h-6 rounded-lg bg-violet-500/20 text-violet-300 flex items-center justify-center text-xs font-bold">8</span>
+                            <h2 class="text-sm font-semibold text-white">Simpan Preset Favorit (My Presets)</h2>
+                        </div>
+                        <p class="text-xs text-zinc-400 mb-3">Simpan kombinasi usia, pakaian, latar, pose, kamera, dan warna favorit Anda ke browser agar bisa dipakai kembali kapan saja.</p>
+
+                        <div class="flex gap-2 mb-4">
+                            <input id="presetNameInput" type="text" placeholder="Nama preset (misal: Studio Pasangan Elegan)" class="flex-1 rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-indigo-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none transition">
+                            <button id="savePresetBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold flex items-center gap-1.5 transition flex-shrink-0">
+                                <i data-lucide="save" class="w-3.5 h-3.5"></i> Simpan
+                            </button>
+                        </div>
+
+                        <div id="savedPresetsList" class="flex flex-col gap-2 max-h-60 overflow-y-auto">
+                            <div class="text-center text-xs text-zinc-500 py-6 border border-dashed border-zinc-800 rounded-xl">
+                                Belum ada preset favorit yang tersimpan.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW TAB 5: ANIMASIKAN (VIDEO) & STORYTELLING MULTIMODAL INTERAKTIF -->
+                <div id="tab-animasi" class="tab-panel hidden flex-col gap-4">
+                    <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-xl flex flex-col gap-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold">
+                                    <i data-lucide="clapperboard" class="w-3.5 h-3.5"></i>
+                                </span>
+                                <div>
+                                    <h2 class="text-sm font-semibold text-white">Animasikan (Video) & Storytelling Multimodal</h2>
+                                    <p class="text-[11px] text-zinc-400">Ruang Kerja Interaktif: susun alur cerita, edit adegan & putar pratinjau animasi 9:16</p>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                                Multimodal Workspace
+                            </span>
+                        </div>
+
+                        <!-- Pilihan List Alur Cerita Otomatis -->
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-300 mb-2">Pilih Alur Cerita (Storyboard Otomatis)</label>
+                            <div id="storyThemeOptions" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                <button type="button" data-story="Sinematik Lambat (Slow Zoom)" class="preset-btn active text-left px-3 py-2 rounded-xl text-xs font-medium border transition">
+                                    <span class="block font-semibold">Sinematik Lambat / Slow Zoom</span>
+                                    <span class="text-[10px] text-zinc-400">Fokus detail wajah & pencahayaan estetik</span>
+                                </button>
+                                <button type="button" data-story="Romantis Pasangan di Studio" class="preset-btn text-left px-3 py-2 rounded-xl text-xs font-medium border transition">
+                                    <span class="block font-semibold">Romantis Pasangan di Studio</span>
+                                    <span class="text-[10px] text-zinc-400">Alur hangat, senyum natural & close-up</span>
+                                </button>
+                                <button type="button" data-story="Showcase Produk Affiliate" class="preset-btn text-left px-3 py-2 rounded-xl text-xs font-medium border transition">
+                                    <span class="block font-semibold">Unboxing / Showcase Produk Affiliate</span>
+                                    <span class="text-[10px] text-zinc-400">Hook masalah → fitur produk → ajakan beli</span>
+                                </button>
+                                <button type="button" data-story="Before-After Transformasi" class="preset-btn text-left px-3 py-2 rounded-xl text-xs font-medium border transition">
+                                    <span class="block font-semibold">Before-After Transformasi</span>
+                                    <span class="text-[10px] text-zinc-400">Kontras foto awal vs hasil studio 28 thn</span>
+                                </button>
+                            </div>
+                            <div class="flex gap-2 mt-2.5">
+                                <input id="storyCustomInput" type="text" placeholder="Atau ketik ide alur cerita kustom (opsional)..." class="flex-1 rounded-xl bg-studio-850 border border-zinc-700/80 focus:border-emerald-500 px-3 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none transition">
+                                <button id="generateStoryBtn" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold flex items-center gap-1.5 transition flex-shrink-0">
+                                    <i data-lucide="wand-2" class="w-3.5 h-3.5"></i>
+                                    Susun Alur AI
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Scene Workspace -->
+                        <div class="flex flex-col gap-2.5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs font-semibold text-zinc-200">Ruang Kerja Adegan (Bisa Diedit Langsung)</span>
+                                <div class="flex items-center gap-1.5">
+                                    <button id="playStoryboardBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-semibold transition">
+                                        <i data-lucide="play" class="w-3.5 h-3.5"></i> Putar Preview
+                                    </button>
+                                    <button id="pauseStoryboardBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-studio-850 hover:bg-studio-800 border border-zinc-700 text-zinc-200 text-[11px] font-semibold transition">
+                                        <i data-lucide="square" class="w-3 h-3"></i> Stop
+                                    </button>
+                                    <button id="copyStoryScriptBtn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-[11px] font-semibold transition">
+                                        <i data-lucide="copy" class="w-3.5 h-3.5"></i> Salin Script
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div id="storyboardScenesContainer" class="flex flex-col gap-2.5">
+                                <div class="text-center text-xs text-zinc-500 py-5 border border-dashed border-zinc-800 rounded-xl">
+                                    Pilih alur cerita lalu klik <strong>"Susun Alur AI"</strong> (atau otomatis muncul setelah Anda generate gambar).
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Auto Prompt Preview Drawer (Collapsible) -->
+                <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl overflow-hidden shadow-lg">
+                    <button id="togglePromptBtn" type="button" class="w-full px-4 py-3 flex items-center justify-between text-xs font-semibold text-zinc-300 hover:text-white hover:bg-studio-850/60 transition">
+                        <span class="flex items-center gap-2">
+                            <i data-lucide="terminal" class="w-4 h-4 text-indigo-400"></i>
+                            Lihat Prompt Otomatis (English)
+                        </span>
+                        <i id="promptChevron" data-lucide="chevron-down" class="w-4 h-4 text-zinc-500 transition-transform duration-200"></i>
+                    </button>
+                    <div id="promptPanel" class="hidden px-4 pb-4 pt-1 border-t border-zinc-800/80">
+                        <textarea id="autoPromptText" readonly rows="4" class="w-full rounded-xl bg-studio-950 border border-zinc-800 p-3 text-[11px] font-mono text-zinc-300 leading-relaxed outline-none resize-none"></textarea>
+                        <div class="flex justify-end mt-2">
+                            <button id="copyPromptBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-[11px] font-semibold text-zinc-200 transition">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i> Salin Prompt
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Primary Action Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                    <button id="generateBtn" type="button" class="sm:col-span-8 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-indigo-600 via-violet-600 to-emerald-600 hover:from-indigo-500 hover:to-emerald-500 active:scale-[0.99] text-white font-semibold text-sm sm:text-base shadow-xl shadow-indigo-600/25 flex items-center justify-center gap-2 transition disabled:opacity-60 disabled:cursor-not-allowed">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        <span id="generateBtnText">Generate Gambar 9:16</span>
+                    </button>
+                    <button id="regenerateBtn" type="button" class="sm:col-span-4 py-3.5 px-4 rounded-2xl bg-studio-850 hover:bg-studio-800 border border-zinc-700 text-zinc-200 font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition disabled:opacity-50">
+                        <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                        Variasi Cepat
+                    </button>
+                </div>
+            </section>
+
+            <!-- RIGHT COLUMN: 9:16 Preview, Safe Zone, Before/After, Color Grading & Download -->
+            <section class="lg:col-span-6 xl:col-span-5 flex flex-col gap-4 lg:sticky lg:top-20">
+
+                <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 sm:p-5 shadow-2xl flex flex-col items-center">
+                    <!-- Preview Top Bar -->
+                    <div class="w-full flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-1.5 bg-studio-950 border border-zinc-800 p-1 rounded-xl">
+                            <button id="viewResultBtn" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-indigo-600 text-white transition">Hasil 9:16</button>
+                            <button id="viewCompareBtn" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-zinc-400 hover:text-white transition">Before / After</button>
+                        </div>
+
+                        <button id="safeZoneToggleBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-semibold bg-studio-850 border border-zinc-700 text-zinc-300 hover:border-indigo-500 transition">
+                            <i data-lucide="layout-template" class="w-3.5 h-3.5"></i>
+                            Safe Zone TikTok: <span id="safeZoneStatus" class="text-zinc-500">OFF</span>
+                        </button>
+                    </div>
+
+                    <!-- Locked 9:16 Canvas Area -->
+                    <div class="relative w-full max-w-[330px] sm:max-w-[350px] aspect-[9/16] rounded-2xl overflow-hidden bg-studio-950 border border-zinc-800 shadow-inner flex items-center justify-center">
+
+                        <!-- Single Result View -->
+                        <div id="singlePreviewWrapper" class="relative w-full h-full flex items-center justify-center">
+                            <div id="previewPlaceholder" class="flex flex-col items-center justify-center text-center p-6">
+                                <div class="w-16 h-16 rounded-2xl bg-studio-850 border border-zinc-800 flex items-center justify-center mb-3">
+                                    <i data-lucide="image" class="w-8 h-8 text-zinc-600"></i>
+                                </div>
+                                <h3 class="text-sm font-semibold text-zinc-300 mb-1">Kanvas Vertikal 9:16</h3>
+                                <p class="text-xs text-zinc-500 max-w-[220px] leading-relaxed">
+                                    Siap menghasilkan potret 1080×1920. Semua menu sudah mendukung mode <strong>Otomatis</strong>.
+                                </p>
+                            </div>
+                            <img id="resultImage" alt="Hasil Generate AI 9:16" class="hidden w-full h-full object-cover transition-all duration-150">
+                        </div>
+
+                        <!-- Side-by-side Before / After View -->
+                        <div id="comparePreviewWrapper" class="hidden w-full h-full grid grid-cols-2 gap-0.5 bg-zinc-800">
+                            <div class="relative w-full h-full bg-studio-950 flex items-center justify-center overflow-hidden">
+                                <img id="compareBeforeImg" alt="Foto Referensi Asli" class="hidden w-full h-full object-cover">
+                                <span id="compareBeforeEmpty" class="text-[10px] text-zinc-500 text-center px-2">Belum ada referensi wajah</span>
+                                <span class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-black/75 text-[9px] font-semibold text-zinc-200">BEFORE</span>
+                            </div>
+                            <div class="relative w-full h-full bg-studio-950 flex items-center justify-center overflow-hidden">
+                                <img id="compareAfterImg" alt="Hasil AI" class="hidden w-full h-full object-cover">
+                                <span id="compareAfterEmpty" class="text-[10px] text-zinc-500 text-center px-2">Belum ada hasil AI</span>
+                                <span class="absolute top-2 right-2 px-1.5 py-0.5 rounded bg-indigo-600/90 text-[9px] font-semibold text-white">AFTER</span>
+                            </div>
+                        </div>
+
+                        <!-- TikTok / Reels Safe Zone Overlay -->
+                        <div id="safeZoneOverlay" class="hidden pointer-events-none absolute inset-0 z-10 flex flex-col justify-between">
+                            <!-- Top bar safe zone -->
+                            <div class="h-12 bg-black/30 border-b border-dashed border-white/40 flex items-center justify-center">
+                                <span class="text-[9px] text-white/80 font-medium tracking-wider uppercase">Area Atas (Following / For You)</span>
+                            </div>
+                            <!-- Middle right icons safe zone -->
+                            <div class="flex-1 flex justify-end items-end pb-4 pr-2">
+                                <div class="w-11 rounded-xl border border-dashed border-emerald-400/70 bg-emerald-950/35 py-3 flex flex-col items-center gap-3 text-white/85">
+                                    <i data-lucide="heart" class="w-4 h-4"></i>
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                    <i data-lucide="bookmark" class="w-4 h-4"></i>
+                                    <i data-lucide="share-2" class="w-4 h-4"></i>
+                                </div>
+                            </div>
+                            <!-- Bottom caption safe zone -->
+                            <div class="h-24 bg-black/40 border-t border-dashed border-amber-400/70 px-3 py-2 flex flex-col justify-end">
+                                <span class="text-[10px] font-semibold text-white/90">@username</span>
+                                <span class="text-[9px] text-amber-200/90">Area Aman Caption & Audio — Hindari wajah/produk di sini</span>
+                            </div>
+                        </div>
+
+                        <!-- Loading Overlay -->
+                        <div id="loadingOverlay" class="hidden absolute inset-0 z-20 animate-shimmer flex flex-col items-center justify-center text-center p-6 bg-studio-900/95">
+                            <div class="w-12 h-12 rounded-full border-4 border-indigo-500/20 border-t-indigo-500 animate-spin mb-4"></div>
+                            <p id="loadingTitle" class="text-sm font-semibold text-white">Memproses Potret AI...</p>
+                            <p id="loadingSubtitle" class="text-xs text-zinc-400 mt-1 max-w-[220px]">Menjaga konsistensi wajah, usia, dan pencahayaan studio</p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Color Grading Panel -->
+                    <div class="w-full mt-4 bg-studio-850/70 border border-zinc-800 rounded-xl p-3">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[11px] font-semibold text-zinc-200 flex items-center gap-1.5">
+                                <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 text-emerald-400"></i>
+                                Color Grading Cepat (Ikut Ter-download)
+                            </span>
+                            <button id="resetColorBtn" type="button" class="text-[10px] font-medium text-indigo-400 hover:text-indigo-300">Reset Warna</button>
+                        </div>
+                        <div class="grid grid-cols-2 gap-x-4 gap-y-2.5 text-[10px]">
+                            <div>
+                                <div class="flex justify-between text-zinc-400 mb-1"><span>Brightness</span><span id="valBrightness">100%</span></div>
+                                <input id="gradeBrightness" type="range" min="70" max="130" value="100" class="w-full">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-zinc-400 mb-1"><span>Contrast</span><span id="valContrast">100%</span></div>
+                                <input id="gradeContrast" type="range" min="70" max="130" value="100" class="w-full">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-zinc-400 mb-1"><span>Warmth</span><span id="valWarmth">0%</span></div>
+                                <input id="gradeWarmth" type="range" min="-30" max="30" value="0" class="w-full">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-zinc-400 mb-1"><span>Saturation</span><span id="valSaturation">100%</span></div>
+                                <input id="gradeSaturation" type="range" min="60" max="150" value="100" class="w-full">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Download Actions -->
+                    <div class="w-full grid grid-cols-2 gap-3 mt-3.5">
+                        <button id="downloadPngBtn" type="button" disabled class="py-2.5 px-4 rounded-xl bg-zinc-100 hover:bg-white text-zinc-950 font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:cursor-not-allowed">
+                            <i data-lucide="download" class="w-4 h-4"></i>
+                            Download PNG
+                        </button>
+                        <button id="downloadJpgBtn" type="button" disabled class="py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition disabled:opacity-40 disabled:cursor-not-allowed">
+                            <i data-lucide="file-image" class="w-4 h-4"></i>
+                            Download JPG
+                        </button>
+                    </div>
+                    <!-- Step 1: Quick Jump to Storytelling Studio -->
+                    <button id="jumpToAnimasiBtn" type="button" class="hidden w-full mt-2.5 py-2.5 px-4 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 font-semibold text-xs flex items-center justify-center gap-2 transition">
+                        <i data-lucide="book-open-text" class="w-4 h-4"></i>
+                        Buat Storytelling
+                    </button>
+
+                    <!-- Step 2 Offer: Appears after Storytelling is generated -->
+                    <div id="animateOfferPanel" class="hidden w-full mt-2.5 p-3 rounded-xl bg-indigo-950/60 border border-indigo-500/40 flex flex-col gap-2">
+                        <p class="text-[11px] font-semibold text-indigo-200 flex items-center gap-1.5">
+                            <i data-lucide="clapperboard" class="w-3.5 h-3.5 text-emerald-400"></i>
+                            Storytelling siap! Mau lanjut animasikan gambar atau buat video?
+                        </p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button id="offerPlayAnimBtn" type="button" class="py-2 px-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-semibold flex items-center justify-center gap-1 transition">
+                                <i data-lucide="play" class="w-3.5 h-3.5"></i> Animasikan Gambar
+                            </button>
+                            <button id="offerCopyVideoBtn" type="button" class="py-2 px-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-semibold flex items-center justify-center gap-1 transition">
+                                <i data-lucide="film" class="w-3.5 h-3.5"></i> Buat Video (Prompt)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW: Panel Caption & Hashtag Otomatis -->
+                <div id="captionPanel" class="hidden bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 shadow-xl flex flex-col gap-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="text-xs font-semibold text-white flex items-center gap-1.5">
+                            <i data-lucide="message-square-text" class="w-4 h-4 text-emerald-400"></i>
+                            Caption & Hashtag Otomatis (TikTok / Reels)
+                        </h3>
+                        <select id="captionStyleSelect" class="rounded-lg bg-studio-850 border border-zinc-700 px-2.5 py-1 text-[11px] text-zinc-200 outline-none focus:border-emerald-500">
+                            <option value="Santai / Affiliate">Gaya: Santai / Affiliate</option>
+                            <option value="Elegan / Estetik">Gaya: Elegan / Estetik</option>
+                            <option value="Edukasi / Motivasi">Gaya: Edukasi / Motivasi</option>
+                        </select>
+                    </div>
+                    <textarea id="autoCaptionText" rows="4" placeholder="Caption & hashtag otomatis akan muncul di sini setelah gambar selesai di-generate..." class="w-full rounded-xl bg-studio-950 border border-zinc-800 p-3 text-xs text-zinc-200 leading-relaxed outline-none focus:border-emerald-500 resize-none"></textarea>
+                    <div class="flex items-center justify-end gap-2">
+                        <button id="regenCaptionBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-studio-850 hover:bg-studio-800 border border-zinc-700 text-xs font-medium text-zinc-200 transition">
+                            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Generate Ulang Caption
+                        </button>
+                        <button id="copyCaptionBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i> Salin Caption & Hashtag
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Galeri Mini (Riwayat Hasil) -->
+                <div class="bg-studio-900 border border-zinc-800/90 rounded-2xl p-4 shadow-xl">
+                    <div class="flex items-center justify-between mb-2.5">
+                        <h3 class="text-xs font-semibold text-zinc-200 flex items-center gap-1.5">
+                            <i data-lucide="history" class="w-4 h-4 text-zinc-400"></i>
+                            Galeri Mini (Riwayat Hasil)
+                        </h3>
+                        <span id="historyCount" class="text-[11px] text-zinc-500">0 gambar</span>
+                    </div>
+                    <div id="historyGrid" class="flex gap-2.5 overflow-x-auto pb-1 min-h-[90px] items-center">
+                        <div class="w-full text-center text-xs text-zinc-500 py-5">
+                            Belum ada variasi gambar yang dibuat pada sesi ini.
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Hidden Export Canvas (1080x1920) -->
+    <canvas id="exportCanvas" width="1080" height="1920" class="hidden"></canvas>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Storage Key for My Presets
+        const PRESET_STORAGE_KEY = 'ai_portrait_studio_pro_presets_v1';
+
+        // Application State
+        const state = {
+            face1: null,
+            face2: null,
+            product: null,
+            outfitMan: null,
+            outfitWoman: null,
+            manAgeMode: 'manual', // Default Pria 28 tahun lebih muda
+            manAge: 28,
+            beardStyle: 'clean', // Default wajah bersih tanpa jenggot
+            womanAgeMode: 'auto',
+            womanAge: 24,
+            similarity: 95,
+            seed: '',
+            seedLocked: false,
+            outfit: 'auto',
+            background: 'auto',
+            pose: 'auto',
+            angle: 'auto',
+            lens: 'auto',
+            lighting: 'auto',
+            batchCount: 1,
+            color: {
+                brightness: 100,
+                contrast: 100,
+                warmth: 0,
+                saturation: 100
+            },
+            safeZone: false,
+            currentResultUrl: null,
+            history: [],
+            storyTheme: 'Sinematik Lambat (Slow Zoom)',
+            storyboardScenes: [],
+            storyTimer: null
+        };
+
+        // Tab Switching Logic
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const targetId = btn.dataset.tab;
+                document.querySelectorAll('.tab-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-indigo-600', 'text-white', 'shadow');
+                    if (b.id !== 'tabAnimasiBtn') b.classList.add('text-zinc-400');
+                });
+                btn.classList.add('active', 'bg-indigo-600', 'text-white', 'shadow');
+                btn.classList.remove('text-zinc-400');
+
+                document.querySelectorAll('.tab-panel').forEach(panel => {
+                    panel.classList.add('hidden');
+                    panel.classList.remove('flex');
+                });
+                const activePanel = document.getElementById(targetId);
+                activePanel.classList.remove('hidden');
+                activePanel.classList.add('flex');
+            });
+        });
+
+        // Step 2 Offer Buttons (After Storytelling is ready)
+        document.getElementById('offerPlayAnimBtn').addEventListener('click', () => {
+            document.getElementById('playStoryboardBtn').click();
+        });
+        document.getElementById('offerCopyVideoBtn').addEventListener('click', () => {
+            document.getElementById('tabAnimasiBtn').click();
+            document.getElementById('copyStoryScriptBtn').click();
+        });
+
+        // Preset Button Group Initializer
+        function initPresetGroup(containerId, stateKey, customInputId = null) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            const buttons = container.querySelectorAll('.preset-btn');
+            const customInput = customInputId ? document.getElementById(customInputId) : null;
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    buttons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    state[stateKey] = btn.dataset.value;
+                    if (customInput) customInput.value = '';
+                    updateAutoPrompt();
+                });
+            });
+
+            if (customInput) {
+                customInput.addEventListener('input', () => {
+                    if (customInput.value.trim() !== '') {
+                        buttons.forEach(b => b.classList.remove('active'));
+                        state[stateKey] = customInput.value.trim();
+                    } else {
+                        buttons[0].classList.add('active');
+                        state[stateKey] = 'auto';
+                    }
+                    updateAutoPrompt();
+                });
+            }
+        }
+
+        initPresetGroup('outfitPresets', 'outfit', 'outfitCustom');
+        initPresetGroup('bgPresets', 'background', 'bgCustom');
+        initPresetGroup('posePresets', 'pose', 'poseCustom');
+        initPresetGroup('anglePresets', 'angle');
+        initPresetGroup('lensPresets', 'lens');
+        initPresetGroup('lightingPresets', 'lighting');
+        initPresetGroup('beardOptions', 'beardStyle');
+
+        // Batch Count Selector
+        document.querySelectorAll('#batchOptions .preset-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#batchOptions .preset-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                state.batchCount = parseInt(btn.dataset.value, 10);
+            });
+        });
+
+        // Man Age Control (Default 28 yrs, younger than original)
+        const manAgeSlider = document.getElementById('manAgeSlider');
+        const manAgeInput = document.getElementById('manAgeInput');
+        const manAgeAutoBtn = document.getElementById('manAgeAutoBtn');
+        const manAgeLabelText = document.getElementById('manAgeLabelText');
+
+        function setManAge(val) {
+            const clamped = Math.max(18, Math.min(80, parseInt(val, 10) || 28));
+            state.manAgeMode = 'manual';
+            state.manAge = clamped;
+            manAgeSlider.value = clamped;
+            manAgeInput.value = clamped;
+            manAgeLabelText.textContent = clamped;
+            manAgeAutoBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-medium border border-zinc-700 bg-studio-900 text-zinc-300 hover:border-indigo-500 transition';
+            updateAutoPrompt();
+        }
+        manAgeSlider.addEventListener('input', e => setManAge(e.target.value));
+        manAgeInput.addEventListener('change', e => setManAge(e.target.value));
+        manAgeAutoBtn.addEventListener('click', () => {
+            state.manAgeMode = 'auto';
+            manAgeAutoBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-medium border border-indigo-500/70 bg-indigo-500/20 text-indigo-200 transition';
+            manAgeLabelText.textContent = 'Otomatis';
+            updateAutoPrompt();
+        });
+
+        // Woman Age Control (Default Auto)
+        const womanAgeSlider = document.getElementById('womanAgeSlider');
+        const womanAgeInput = document.getElementById('womanAgeInput');
+        const womanAgeAutoBtn = document.getElementById('womanAgeAutoBtn');
+        const womanAgeSubtext = document.getElementById('womanAgeSubtext');
+
+        function setWomanAge(val) {
+            const clamped = Math.max(5, Math.min(80, parseInt(val, 10) || 24));
+            state.womanAgeMode = 'manual';
+            state.womanAge = clamped;
+            womanAgeSlider.value = clamped;
+            womanAgeInput.value = clamped;
+            womanAgeSubtext.textContent = `Target usia manual: ${clamped} tahun`;
+            womanAgeAutoBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-medium border border-zinc-700 bg-studio-900 text-zinc-300 hover:border-indigo-500 transition';
+            updateAutoPrompt();
+        }
+        womanAgeSlider.addEventListener('input', e => setWomanAge(e.target.value));
+        womanAgeInput.addEventListener('change', e => setWomanAge(e.target.value));
+        womanAgeAutoBtn.addEventListener('click', () => {
+            state.womanAgeMode = 'auto';
+            womanAgeSubtext.textContent = 'Mode: Otomatis (AI menyesuaikan alami)';
+            womanAgeAutoBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-medium border border-indigo-500/70 bg-indigo-500/20 text-indigo-200 transition';
+            updateAutoPrompt();
+        });
+
+        // Face Similarity Slider
+        const similaritySlider = document.getElementById('similaritySlider');
+        const similarityLabel = document.getElementById('similarityLabel');
+        similaritySlider.addEventListener('input', e => {
+            const v = parseInt(e.target.value, 10);
+            state.similarity = v;
+            if (v >= 90) similarityLabel.textContent = `Sangat Mirip (${v}%)`;
+            else if (v >= 75) similarityLabel.textContent = `Mirip Seimbang (${v}%)`;
+            else similarityLabel.textContent = `Fleksibel (${v}%)`;
+            updateAutoPrompt();
+        });
+
+        // Seed Lock Controls
+        const seedInput = document.getElementById('seedInput');
+        document.getElementById('seedRandomBtn').addEventListener('click', () => {
+            const rand = Math.floor(100000 + Math.random() * 899999);
+            seedInput.value = rand;
+            state.seed = String(rand);
+            updateAutoPrompt();
+        });
+        document.getElementById('seedAutoBtn').addEventListener('click', () => {
+            seedInput.value = '';
+            state.seed = '';
+            state.seedLocked = false;
+            document.getElementById('seedLockIcon').setAttribute('data-lucide', 'unlock');
+            lucide.createIcons();
+            updateAutoPrompt();
+        });
+        document.getElementById('seedLockBtn').addEventListener('click', () => {
+            state.seedLocked = !state.seedLocked;
+            if (state.seedLocked && !seedInput.value) {
+                const rand = Math.floor(100000 + Math.random() * 899999);
+                seedInput.value = rand;
+                state.seed = String(rand);
+            }
+            document.getElementById('seedLockIcon').setAttribute('data-lucide', state.seedLocked ? 'lock' : 'unlock');
+            lucide.createIcons();
+            showToast(state.seedLocked ? 'Seed gaya dikunci.' : 'Kunci seed dibuka.', 'info');
+            updateAutoPrompt();
+        });
+        seedInput.addEventListener('input', e => {
+            state.seed = e.target.value.trim();
+            updateAutoPrompt();
+        });
+
+        // Auto Negative Prompt & Auto Product Note
+        document.getElementById('fillNegativeBtn').addEventListener('click', () => {
+            document.getElementById('negativePrompt').value = 'blur, distorted face, extra fingers, bad anatomy, cartoon, watermark, weird text, beard, mustache, stubble, facial hair on man, plastic skin, low quality';
+            updateAutoPrompt();
+            showToast('Negative prompt otomatis diisi.', 'success');
+        });
+        document.getElementById('negativePrompt').addEventListener('input', updateAutoPrompt);
+        document.getElementById('btnAutoProductNote').addEventListener('click', () => {
+            document.getElementById('productNote').value = '';
+            updateAutoPrompt();
+            showToast('Catatan produk disetel ke Otomatis.', 'info');
+        });
+        document.getElementById('productNote').addEventListener('input', updateAutoPrompt);
+
+        // Text Inputs & Auto Buttons for Men's & Women's Outfit References
+        document.getElementById('outfitManText').addEventListener('input', updateAutoPrompt);
+        document.getElementById('outfitManAutoBtn').addEventListener('click', () => {
+            document.getElementById('outfitManText').value = '';
+            updateAutoPrompt();
+            showToast('Referensi pakaian pria disetel ke Otomatis.', 'info');
+        });
+        document.getElementById('outfitWomanText').addEventListener('input', updateAutoPrompt);
+        document.getElementById('outfitWomanAutoBtn').addEventListener('click', () => {
+            document.getElementById('outfitWomanText').value = '';
+            updateAutoPrompt();
+            showToast('Referensi pakaian wanita disetel ke Otomatis.', 'info');
+        });
+
+        // Upload Handlers
+        function triggerUpload(inputId) {
+            document.getElementById(inputId).click();
+        }
+        function setupUpload(slotKey, dropzoneId, inputId, placeholderId, previewId, actionsId, statusId) {
+            const dropzone = document.getElementById(dropzoneId);
+            const input = document.getElementById(inputId);
+
+            dropzone.addEventListener('click', e => {
+                if (e.target.closest('button')) return;
+                input.click();
+            });
+
+            input.addEventListener('change', e => {
+                const file = e.target.files?.[0];
+                if (!file || !file.type.startsWith('image/')) {
+                    showToast('Pilih file gambar PNG, JPG, atau WEBP.', 'error');
+                    return;
+                }
+                const reader = new FileReader();
+                reader.onload = ev => {
+                    const dataUrl = ev.target.result;
+                    state[slotKey] = {
+                        mimeType: file.type,
+                        base64: dataUrl.split(',')[1],
+                        dataUrl
+                    };
+                    document.getElementById(placeholderId).classList.add('hidden');
+                    const img = document.getElementById(previewId);
+                    img.src = dataUrl;
+                    img.classList.remove('hidden');
+                    document.getElementById(actionsId).classList.remove('hidden');
+                    const statusEl = document.getElementById(statusId);
+                    statusEl.textContent = 'Terpasang';
+                    statusEl.className = 'text-[10px] text-emerald-400 font-semibold';
+
+                    if (slotKey === 'face1') {
+                        document.getElementById('compareBeforeImg').src = dataUrl;
+                        document.getElementById('compareBeforeImg').classList.remove('hidden');
+                        document.getElementById('compareBeforeEmpty').classList.add('hidden');
+                    }
+                    updateAutoPrompt();
+                    showToast('Foto referensi berhasil diunggah.', 'success');
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+        function removeImage(slotKey) {
+            state[slotKey] = null;
+            const cfg = {
+                face1: ['face1Input', 'face1Placeholder', 'face1Preview', 'face1Actions', 'face1Status', 'Belum ada'],
+                face2: ['face2Input', 'face2Placeholder', 'face2Preview', 'face2Actions', 'face2Status', 'Opsional'],
+                product: ['productInput', 'productPlaceholder', 'productPreview', 'productActions', 'productStatus', 'Opsional'],
+                outfitMan: ['outfitManInput', 'outfitManPlaceholder', 'outfitManPreview', 'outfitManActions', 'outfitManStatus', 'Opsional'],
+                outfitWoman: ['outfitWomanInput', 'outfitWomanPlaceholder', 'outfitWomanPreview', 'outfitWomanActions', 'outfitWomanStatus', 'Opsional']
+            }[slotKey];
+            document.getElementById(cfg[0]).value = '';
+            document.getElementById(cfg[1]).classList.remove('hidden');
+            document.getElementById(cfg[2]).classList.add('hidden');
+            document.getElementById(cfg[3]).classList.add('hidden');
+            const st = document.getElementById(cfg[4]);
+            st.textContent = cfg[5];
+            st.className = 'text-[10px] text-zinc-500';
+            if (slotKey === 'face1') {
+                document.getElementById('compareBeforeImg').classList.add('hidden');
+                document.getElementById('compareBeforeEmpty').classList.remove('hidden');
+            }
+            updateAutoPrompt();
+        }
+
+        setupUpload('face1', 'face1Dropzone', 'face1Input', 'face1Placeholder', 'face1Preview', 'face1Actions', 'face1Status');
+        setupUpload('face2', 'face2Dropzone', 'face2Input', 'face2Placeholder', 'face2Preview', 'face2Actions', 'face2Status');
+        setupUpload('product', 'productDropzone', 'productInput', 'productPlaceholder', 'productPreview', 'productActions', 'productStatus');
+        setupUpload('outfitMan', 'outfitManDropzone', 'outfitManInput', 'outfitManPlaceholder', 'outfitManPreview', 'outfitManActions', 'outfitManStatus');
+        setupUpload('outfitWoman', 'outfitWomanDropzone', 'outfitWomanInput', 'outfitWomanPlaceholder', 'outfitWomanPreview', 'outfitWomanActions', 'outfitWomanStatus');
+
+        // Build Complete Prompt
+        function buildPrompt(variationNote = '') {
+            const hasFace1 = Boolean(state.face1);
+            const hasFace2 = Boolean(state.face2);
+            const hasProduct = Boolean(state.product);
+            const hasOutfitMan = Boolean(state.outfitMan);
+            const hasOutfitWoman = Boolean(state.outfitWoman);
+            const outfitManCustomText = document.getElementById('outfitManText')?.value.trim() || '';
+            const outfitWomanCustomText = document.getElementById('outfitWomanText')?.value.trim() || '';
+            const productNote = document.getElementById('productNote').value.trim();
+            const negPrompt = document.getElementById('negativePrompt').value.trim();
+
+            const manAgeDesc = state.manAgeMode === 'auto'
+                ? 'natural youthful adult age'
+                : `looking visibly younger and fresh at exact age ${state.manAge} years old compared to the original photo`;
+
+            const beardDesc = state.beardStyle === 'clean'
+                ? 'completely clean-shaven face with zero beard, zero mustache, and smooth natural skin'
+                : state.beardStyle === 'light'
+                    ? 'very neat light trimmed facial hair'
+                    : 'natural grooming matching reference';
+
+            const womanAgeDesc = state.womanAgeMode === 'auto'
+                ? 'natural youthful matching age'
+                : `exact age ${state.womanAge} years old`;
+
+            let subjectText = '';
+            if (hasFace1 && hasFace2) {
+                subjectText = `A photorealistic vertical 9:16 portrait of the exact same couple from the two provided reference images. Strictly preserve both individuals' facial identities (${state.similarity}% face similarity lock). The man is ${manAgeDesc} with a ${beardDesc}. The woman is ${womanAgeDesc}.`;
+            } else if (hasFace1) {
+                subjectText = `A photorealistic vertical 9:16 portrait of the exact same man/person from the provided reference image. Strictly preserve exact facial identity (${state.similarity}% face similarity lock), appearing ${manAgeDesc} with a ${beardDesc}.`;
+            } else {
+                subjectText = `A photorealistic vertical 9:16 portrait of an attractive Indonesian/Asian young adult (${manAgeDesc}, ${beardDesc}).`;
+            }
+
+            const outfitText = state.outfit === 'auto'
+                ? 'clean stylish casual-smart modern outfit with harmonious fresh tones, crisp realistic fabric texture'
+                : state.outfit;
+            const outfitRefText = `${hasOutfitMan ? ' For the man, strictly wear the exact outfit/clothing shown in the uploaded men\'s clothing reference image.' : ''}${outfitManCustomText ? ` Man's clothing detail: ${outfitManCustomText}.` : ''}${hasOutfitWoman ? ' For the woman, strictly wear the exact outfit/clothing shown in the uploaded women\'s clothing reference image.' : ''}${outfitWomanCustomText ? ` Woman's clothing detail: ${outfitWomanCustomText}.` : ''}`;
+            const bgText = state.background === 'auto'
+                ? 'bright airy outdoor scenic street or charming minimalist daylight backdrop with soft lush greenery, warm neutral architecture, and clean atmospheric depth'
+                : state.background;
+            const poseText = state.pose === 'auto'
+                ? 'natural candid relaxed posture, looking gently aside or warmly at the camera with a bright genuine smile'
+                : state.pose;
+            const angleText = state.angle === 'auto'
+                ? 'balanced vertical editorial portrait framing (three-quarter or half-body)'
+                : state.angle;
+            const lensText = state.lens === 'auto'
+                ? 'shot on professional DSLR 85mm f/1.4 portrait lens, ultra-sharp eyes, natural radiant porcelain skin texture, creamy smooth background bokeh'
+                : state.lens;
+            const lightText = state.lighting === 'auto'
+                ? 'bright crisp airy natural daylight, high-key balanced exposure, luminous clean skin tones, zero harsh muddy shadows, vivid realistic colors'
+                : state.lighting;
+            const productText = hasProduct
+                ? ` Seamlessly integrate the exact product/object from the additional reference image${productNote ? ` (${productNote})` : ', naturally held or worn with realistic lighting and shadows'}.`
+                : '';
+            const seedText = state.seed ? ` [Style Seed: ${state.seed}]` : '';
+            const varText = variationNote ? ` Variation focus: ${variationNote}.` : '';
+            const avoidText = negPrompt ? ` Strictly avoid: ${negPrompt}.` : '';
+
+            return `${subjectText} Clothing: ${outfitText}.${outfitRefText} Setting & Background: ${bgText}. Pose & Expression: ${poseText}. Camera angle: ${angleText}. Lens & Optical look: ${lensText}. Lighting: ${lightText}.${productText}${varText}${seedText} Vertical 9:16 TikTok/Reels framing, crisp realistic daylight photography quality, no watermark, no text.${avoidText}`;
+        }
+
+        // Update Auto Prompt Preview
+        function updateAutoPrompt() {
+            const ta = document.getElementById('autoPromptText');
+            if (ta) ta.value = buildPrompt();
+        }
+        updateAutoPrompt();
+
+        // Toggle Auto Prompt Drawer
+        document.getElementById('togglePromptBtn').addEventListener('click', () => {
+            const panel = document.getElementById('promptPanel');
+            const chevron = document.getElementById('promptChevron');
+            const isHidden = panel.classList.contains('hidden');
+            panel.classList.toggle('hidden', !isHidden);
+            chevron.classList.toggle('rotate-180', isHidden);
+        });
+        document.getElementById('copyPromptBtn').addEventListener('click', () => {
+            const ta = document.getElementById('autoPromptText');
+            ta.select();
+            try {
+                document.execCommand('copy');
+                showToast('Prompt berhasil disalin ke clipboard.', 'success');
+            } catch (e) {
+                showToast('Gagal menyalin prompt.', 'error');
+            }
+        });
+
+        // View Toggle: Single Result vs Before/After
+        const viewResultBtn = document.getElementById('viewResultBtn');
+        const viewCompareBtn = document.getElementById('viewCompareBtn');
+        const singleWrapper = document.getElementById('singlePreviewWrapper');
+        const compareWrapper = document.getElementById('comparePreviewWrapper');
+
+        viewResultBtn.addEventListener('click', () => {
+            singleWrapper.classList.remove('hidden');
+            compareWrapper.classList.add('hidden');
+            viewResultBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-indigo-600 text-white transition';
+            viewCompareBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold text-zinc-400 hover:text-white transition';
+        });
+        viewCompareBtn.addEventListener('click', () => {
+            singleWrapper.classList.add('hidden');
+            compareWrapper.classList.remove('hidden');
+            viewCompareBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-indigo-600 text-white transition';
+            viewResultBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold text-zinc-400 hover:text-white transition';
+        });
+
+        // Safe Zone Toggle
+        document.getElementById('safeZoneToggleBtn').addEventListener('click', () => {
+            state.safeZone = !state.safeZone;
+            const overlay = document.getElementById('safeZoneOverlay');
+            const status = document.getElementById('safeZoneStatus');
+            if (state.safeZone) {
+                overlay.classList.remove('hidden');
+                status.textContent = 'ON';
+                status.className = 'text-emerald-400 font-bold';
+            } else {
+                overlay.classList.add('hidden');
+                status.textContent = 'OFF';
+                status.className = 'text-zinc-500';
+            }
+        });
+
+        // Color Grading Real-Time Preview
+        function getCssFilterString() {
+            const { brightness, contrast, warmth, saturation } = state.color;
+            const sepia = warmth > 0 ? warmth * 0.8 : 0;
+            const hueRotate = warmth < 0 ? warmth * 0.5 : 0;
+            return `brightness(${brightness}%) contrast(${contrast}%) saturate(${saturation}%) sepia(${sepia}%) hue-rotate(${hueRotate}deg)`;
+        }
+        function applyColorGrading() {
+            const filterStr = getCssFilterString();
+            document.getElementById('resultImage').style.filter = filterStr;
+            document.getElementById('compareAfterImg').style.filter = filterStr;
+            document.getElementById('valBrightness').textContent = `${state.color.brightness}%`;
+            document.getElementById('valContrast').textContent = `${state.color.contrast}%`;
+            document.getElementById('valWarmth').textContent = `${state.color.warmth}%`;
+            document.getElementById('valSaturation').textContent = `${state.color.saturation}%`;
+        }
+        ['Brightness', 'Contrast', 'Warmth', 'Saturation'].forEach(key => {
+            const lower = key.toLowerCase();
+            document.getElementById(`grade${key}`).addEventListener('input', e => {
+                state.color[lower] = parseInt(e.target.value, 10);
+                applyColorGrading();
+            });
+        });
+        document.getElementById('resetColorBtn').addEventListener('click', () => {
+            state.color = { brightness: 100, contrast: 100, warmth: 0, saturation: 100 };
+            document.getElementById('gradeBrightness').value = 100;
+            document.getElementById('gradeContrast').value = 100;
+            document.getElementById('gradeWarmth').value = 0;
+            document.getElementById('gradeSaturation').value = 100;
+            applyColorGrading();
+            showToast('Color grading direset ke normal.', 'info');
+        });
+
+        // Toast Helper
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            const palette = {
+                success: 'bg-emerald-950/95 border-emerald-500/40 text-emerald-200',
+                error: 'bg-rose-950/95 border-rose-500/40 text-rose-200',
+                info: 'bg-zinc-900/95 border-zinc-700 text-zinc-200'
+            };
+            const el = document.createElement('div');
+            el.className = `pointer-events-auto border rounded-xl px-4 py-3 text-xs font-medium shadow-xl backdrop-blur-md transition-all duration-300 ${palette[type]}`;
+            el.textContent = message;
+            container.appendChild(el);
+            setTimeout(() => {
+                el.style.opacity = '0';
+                setTimeout(() => el.remove(), 300);
+            }, 3500);
+        }
+
+        // Exponential Backoff Fetch Helper
+        async function fetchWithRetry(url, options, maxRetries = 3) {
+            for (let attempt = 0; attempt < maxRetries; attempt++) {
+                try {
+                    const res = await fetch(url, options);
+                    if (res.status === 429 || res.status >= 500) {
+                        throw new Error(`Server sibuk (HTTP ${res.status})`);
+                    }
+                    return res;
+                } catch (err) {
+                    if (attempt === maxRetries - 1) throw err;
+                    await new Promise(r => setTimeout(r, Math.pow(2, attempt) * 1000));
+                }
+            }
+        }
+
+        // Generate Single Image via Gemini API
+        async function generateSingleImage(variationNote = '') {
+            const parts = [{ text: buildPrompt(variationNote) }];
+            if (state.face1) parts.push({ inlineData: { mimeType: state.face1.mimeType, data: state.face1.base64 } });
+            if (state.face2) parts.push({ inlineData: { mimeType: state.face2.mimeType, data: state.face2.base64 } });
+            if (state.product) parts.push({ inlineData: { mimeType: state.product.mimeType, data: state.product.base64 } });
+            if (state.outfitMan) parts.push({ inlineData: { mimeType: state.outfitMan.mimeType, data: state.outfitMan.base64 } });
+            if (state.outfitWoman) parts.push({ inlineData: { mimeType: state.outfitWoman.mimeType, data: state.outfitWoman.base64 } });
+
+            const payload = {
+                contents: [{ role: 'user', parts }],
+                generationConfig: {
+                    responseModalities: ['IMAGE'],
+                    imageConfig: { aspectRatio: '9:16' }
+                }
+            };
+
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-image:generateContent?key=${apiKey}`;
+
+            const response = await fetchWithRetry(apiUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            const result = await response.json();
+            const imagePart = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+            if (!imagePart?.inlineData?.data) {
+                throw new Error(result?.error?.message || 'Tidak ada data gambar yang dikembalikan oleh API.');
+            }
+            return `data:${imagePart.inlineData.mimeType || 'image/png'};base64,${imagePart.inlineData.data}`;
+        }
+
+        function setDisplayedResult(url) {
+            state.currentResultUrl = url;
+            document.getElementById('previewPlaceholder').classList.add('hidden');
+            const img = document.getElementById('resultImage');
+            img.src = url;
+            img.classList.remove('hidden');
+
+            const afterImg = document.getElementById('compareAfterImg');
+            afterImg.src = url;
+            afterImg.classList.remove('hidden');
+            document.getElementById('compareAfterEmpty').classList.add('hidden');
+
+            document.getElementById('downloadPngBtn').disabled = false;
+            document.getElementById('downloadJpgBtn').disabled = false;
+            document.getElementById('jumpToAnimasiBtn').classList.remove('hidden');
+            document.getElementById('captionPanel').classList.remove('hidden');
+            applyColorGrading();
+        }
+
+        // NEW: Auto Generate Caption & Hashtags via Gemini API
+        async function generateAutoCaption() {
+            const textarea = document.getElementById('autoCaptionText');
+            const style = document.getElementById('captionStyleSelect').value;
+            textarea.value = 'Menyusun caption & hashtag otomatis dengan AI...';
+            try {
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+                const userPrompt = `Buatkan caption TikTok/Reels/Shorts berbahasa Indonesia dengan gaya "${style}" beserta 6-8 hashtag relevan untuk foto potret 9:16 berikut. Deskripsi konteks foto: ${buildPrompt()}. Berikan langsung hasil caption + hashtag siap salin tanpa kata pengantar.`;
+                const res = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ contents: [{ parts: [{ text: userPrompt }] }] })
+                });
+                const data = await res.json();
+                const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+                if (text) {
+                    textarea.value = text.trim();
+                } else {
+                    throw new Error('Caption kosong');
+                }
+            } catch (e) {
+                textarea.value = `Hasil potret studio estetik 9:16 dengan kualitas tajam & pencahayaan natural ✨\n\n#StudioFrediBengalon #PotretAI #FotoStudio #TikTokIndonesia #KontenEstetik`;
+            }
+        }
+
+        document.getElementById('regenCaptionBtn').addEventListener('click', generateAutoCaption);
+        document.getElementById('captionStyleSelect').addEventListener('change', generateAutoCaption);
+        document.getElementById('copyCaptionBtn').addEventListener('click', () => {
+            const ta = document.getElementById('autoCaptionText');
+            ta.select();
+            try {
+                document.execCommand('copy');
+                showToast('Caption & hashtag berhasil disalin!', 'success');
+            } catch {
+                showToast('Gagal menyalin caption.', 'error');
+            }
+        });
+
+        // NEW: Jump to Animasi Tab
+        document.getElementById('jumpToAnimasiBtn').addEventListener('click', () => {
+            document.getElementById('tabAnimasiBtn').click();
+            if (state.storyboardScenes.length === 0) {
+                generateAutoStoryboard();
+            }
+        });
+
+        // NEW: Storyboard Theme Selection
+        document.querySelectorAll('#storyThemeOptions .preset-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#storyThemeOptions .preset-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                state.storyTheme = btn.dataset.story;
+                document.getElementById('storyCustomInput').value = '';
+            });
+        });
+
+        // NEW: Generate Multimodal Storyboard via Gemini API (Structured JSON)
+        async function generateAutoStoryboard() {
+            const container = document.getElementById('storyboardScenesContainer');
+            const customIdea = document.getElementById('storyCustomInput').value.trim();
+            const chosenTheme = customIdea || state.storyTheme;
+            container.innerHTML = '<div class="text-center text-xs text-emerald-300 py-5 border border-dashed border-emerald-500/40 rounded-xl animate-pulse">AI sedang menyusun alur cerita 3 adegan (Scene 1–3)...</div>';
+
+            try {
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+                const prompt = `Buatkan storyboard video pendek 9:16 sebanyak 3 adegan (Scene 1, 2, 3) dalam Bahasa Indonesia untuk tema "${chosenTheme}" berdasarkan foto potret studio ini. Sertakan narasi VO singkat, durasi (detik), gerakan kamera (pilih salah satu: zoom_in, zoom_out, pan_left), dan motion prompt bahasa Inggris untuk generator video (Veo/Runway/Kling).`;
+                const res = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: prompt }] }],
+                        generationConfig: {
+                            responseMimeType: 'application/json',
+                            responseSchema: {
+                                type: 'ARRAY',
+                                items: {
+                                    type: 'OBJECT',
+                                    properties: {
+                                        scene: { type: 'STRING' },
+                                        duration: { type: 'NUMBER' },
+                                        cameraMotion: { type: 'STRING' },
+                                        narration: { type: 'STRING' },
+                                        motionPrompt: { type: 'STRING' }
+                                    }
+                                }
+                            }
+                        }
+                    })
+                });
+                const data = await res.json();
+                const rawJson = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+                state.storyboardScenes = JSON.parse(rawJson);
+                renderStoryboardScenes();
+                document.getElementById('animateOfferPanel').classList.remove('hidden');
+                showToast('Alur cerita 3 adegan siap! Silakan lanjut animasikan gambar atau buat video.', 'success');
+            } catch (e) {
+                // Fallback scenes if offline/error
+                state.storyboardScenes = [
+                    { scene: 'Scene 1 — Opening Hook', duration: 4, cameraMotion: 'zoom_in', narration: 'Siap tampil lebih segar dan elegan di setiap momen?', motionPrompt: 'Slow cinematic push-in zoom toward faces, soft warm studio bokeh glow, natural subtle blinking and gentle smile.' },
+                    { scene: 'Scene 2 — Highlight Detail', duration: 5, cameraMotion: 'pan_left', narration: 'Detail pencahayaan studio lembut yang menonjolkan karakter terbaikmu.', motionPrompt: 'Smooth gentle horizontal camera pan across subjects, soft natural hair movement, realistic fabric texture.' },
+                    { scene: 'Scene 3 — Closing CTA', duration: 4, cameraMotion: 'zoom_out', narration: 'Wujudkan potret impianmu sekarang bersama Studio Fredi Bengalon.', motionPrompt: 'Slow graceful pull-back reveal showing full 9:16 portrait framing, warm smile holding gaze into camera.' }
+                ];
+                renderStoryboardScenes();
+                document.getElementById('animateOfferPanel').classList.remove('hidden');
+            }
+        }
+
+        function renderStoryboardScenes() {
+            const container = document.getElementById('storyboardScenesContainer');
+            container.innerHTML = '';
+            state.storyboardScenes.forEach((sc, idx) => {
+                const card = document.createElement('div');
+                card.className = 'bg-studio-850 border border-zinc-800 rounded-xl p-3 flex flex-col gap-2';
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-semibold text-indigo-300">${sc.scene || `Scene ${idx + 1}`}</span>
+                        <div class="flex items-center gap-2 text-[10px]">
+                            <select data-motion="${idx}" class="rounded-lg bg-studio-900 border border-zinc-700 px-2 py-1 text-zinc-200 outline-none">
+                                <option value="zoom_in" ${sc.cameraMotion === 'zoom_in' ? 'selected' : ''}>Zoom In</option>
+                                <option value="zoom_out" ${sc.cameraMotion === 'zoom_out' ? 'selected' : ''}>Zoom Out</option>
+                                <option value="pan_left" ${sc.cameraMotion === 'pan_left' ? 'selected' : ''}>Pan Kiri</option>
+                            </select>
+                            <input data-dur="${idx}" type="number" min="2" max="15" value="${sc.duration || 4}" class="w-11 text-center rounded-lg bg-studio-900 border border-zinc-700 px-1 py-1 text-zinc-200 outline-none">
+                            <span class="text-zinc-500">dtk</span>
+                        </div>
+                    </div>
+                    <textarea data-narr="${idx}" rows="2" class="w-full rounded-lg bg-studio-900 border border-zinc-800 p-2 text-xs text-zinc-200 outline-none focus:border-emerald-500 resize-none" placeholder="Narasi / Voice Over...">${sc.narration || ''}</textarea>
+                    <input data-prompt="${idx}" type="text" value="${(sc.motionPrompt || '').replace(/"/g, '&quot;')}" class="w-full rounded-lg bg-studio-950 border border-zinc-800 px-2.5 py-1.5 text-[11px] font-mono text-zinc-400 outline-none focus:border-indigo-500" placeholder="Motion prompt (English)...">
+                `;
+                card.querySelector(`[data-motion="${idx}"]`).addEventListener('change', e => state.storyboardScenes[idx].cameraMotion = e.target.value);
+                card.querySelector(`[data-dur="${idx}"]`).addEventListener('change', e => state.storyboardScenes[idx].duration = parseInt(e.target.value, 10) || 4);
+                card.querySelector(`[data-narr="${idx}"]`).addEventListener('input', e => state.storyboardScenes[idx].narration = e.target.value);
+                card.querySelector(`[data-prompt="${idx}"]`).addEventListener('input', e => state.storyboardScenes[idx].motionPrompt = e.target.value);
+                container.appendChild(card);
+            });
+        }
+
+        document.getElementById('generateStoryBtn').addEventListener('click', generateAutoStoryboard);
+
+        // Ken Burns Storyboard Preview Player
+        function stopStoryboardPreview() {
+            if (state.storyTimer) clearTimeout(state.storyTimer);
+            const img = document.getElementById('resultImage');
+            img.classList.remove('kb-zoom-in', 'kb-zoom-out', 'kb-pan-left');
+        }
+        document.getElementById('pauseStoryboardBtn').addEventListener('click', () => {
+            stopStoryboardPreview();
+            showToast('Preview animasi dihentikan.', 'info');
+        });
+        document.getElementById('playStoryboardBtn').addEventListener('click', () => {
+            if (!state.currentResultUrl) {
+                showToast('Generate gambar terlebih dahulu untuk memutar preview.', 'error');
+                return;
+            }
+            if (state.storyboardScenes.length === 0) {
+                showToast('Susun alur cerita terlebih dahulu.', 'error');
+                return;
+            }
+            stopStoryboardPreview();
+            viewResultBtn.click();
+            const img = document.getElementById('resultImage');
+            let i = 0;
+            const playNext = () => {
+                if (i >= state.storyboardScenes.length) {
+                    stopStoryboardPreview();
+                    showToast('Preview storytelling selesai.', 'success');
+                    return;
+                }
+                const sc = state.storyboardScenes[i];
+                img.classList.remove('kb-zoom-in', 'kb-zoom-out', 'kb-pan-left');
+                void img.offsetWidth; // trigger reflow
+                const cls = sc.cameraMotion === 'zoom_out' ? 'kb-zoom-out' : sc.cameraMotion === 'pan_left' ? 'kb-pan-left' : 'kb-zoom-in';
+                img.classList.add(cls);
+                showToast(`${sc.scene}: "${sc.narration}"`, 'info');
+                i++;
+                state.storyTimer = setTimeout(playNext, (sc.duration || 4) * 1000);
+            };
+            playNext();
+        });
+
+        document.getElementById('copyStoryScriptBtn').addEventListener('click', () => {
+            if (state.storyboardScenes.length === 0) return;
+            const text = state.storyboardScenes.map((s, i) =>
+                `${s.scene || `Scene ${i + 1}`} (${s.duration} dtk | ${s.cameraMotion})\nNarasi/VO: ${s.narration}\nMotion Prompt (Veo/Runway/Kling): ${s.motionPrompt}`
+            ).join('\n\n');
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+                document.execCommand('copy');
+                showToast('Script & Motion Prompt video berhasil disalin!', 'success');
+            } catch {
+                showToast('Gagal menyalin script.', 'error');
+            }
+            document.body.removeChild(ta);
+        });
+
+        async function runGeneration(countOverride = null) {
+            const total = countOverride || state.batchCount;
+            const genBtn = document.getElementById('generateBtn');
+            const regenBtn = document.getElementById('regenerateBtn');
+            const overlay = document.getElementById('loadingOverlay');
+            const titleEl = document.getElementById('loadingTitle');
+
+            genBtn.disabled = true;
+            regenBtn.disabled = true;
+            overlay.classList.remove('hidden');
+
+            const variationHints = [
+                'warm gentle smile facing camera',
+                'subtle candid head tilt with soft laugh',
+                'elegant relaxed studio posture looking slightly side',
+                'bright cheerful expression, balanced editorial framing'
+            ];
+
+            let successCount = 0;
+            try {
+                for (let i = 0; i < total; i++) {
+                    titleEl.textContent = total > 1 ? `Memproses Variasi ${i + 1} dari ${total}...` : 'Memproses Potret AI...';
+                    const url = await generateSingleImage(total > 1 ? variationHints[i % variationHints.length] : '');
+                    setDisplayedResult(url);
+                    addToHistory(url);
+                    successCount++;
+                }
+                showToast(`Berhasil membuat ${successCount} gambar potret 9:16!`, 'success');
+                // Automatically generate caption & storyboard in background
+                generateAutoCaption();
+                generateAutoStoryboard();
+            } catch (err) {
+                showToast(`Gagal membuat gambar: ${err.message}`, 'error');
+            } finally {
+                genBtn.disabled = false;
+                regenBtn.disabled = false;
+                overlay.classList.add('hidden');
+            }
+        }
+
+        document.getElementById('generateBtn').addEventListener('click', () => runGeneration());
+        document.getElementById('regenerateBtn').addEventListener('click', () => runGeneration(1));
+
+        // History Gallery Mini
+        function addToHistory(dataUrl) {
+            state.history.unshift({
+                url: dataUrl,
+                time: new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+            });
+            if (state.history.length > 12) state.history.pop();
+            renderHistory();
+        }
+        function renderHistory() {
+            const grid = document.getElementById('historyGrid');
+            document.getElementById('historyCount').textContent = `${state.history.length} gambar`;
+            if (state.history.length === 0) {
+                grid.innerHTML = '<div class="w-full text-center text-xs text-zinc-500 py-5">Belum ada variasi gambar yang dibuat pada sesi ini.</div>';
+                return;
+            }
+            grid.innerHTML = '';
+            state.history.forEach((item, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'relative flex-shrink-0 w-14 aspect-[9/16] rounded-lg overflow-hidden border border-zinc-700 hover:border-indigo-400 transition';
+                btn.innerHTML = `<img src="${item.url}" alt="Riwayat ${idx + 1}" class="w-full h-full object-cover"><span class="absolute bottom-0 inset-x-0 bg-black/75 text-[9px] text-zinc-200 text-center">${item.time}</span>`;
+                btn.addEventListener('click', () => setDisplayedResult(item.url));
+                grid.appendChild(btn);
+            });
+        }
+
+        // Export PNG / JPG (1080x1920 with Color Grading applied)
+        function exportImage(format) {
+            if (!state.currentResultUrl) return;
+            const canvas = document.getElementById('exportCanvas');
+            const ctx = canvas.getContext('2d');
+            const img = new Image();
+            img.crossOrigin = 'anonymous';
+            img.onload = () => {
+                const targetW = 1080;
+                const targetH = 1920;
+                canvas.width = targetW;
+                canvas.height = targetH;
+
+                const imgRatio = img.width / img.height;
+                const targetRatio = targetW / targetH;
+                let drawW, drawH, offX, offY;
+                if (imgRatio > targetRatio) {
+                    drawH = targetH;
+                    drawW = img.width * (targetH / img.height);
+                    offX = (targetW - drawW) / 2;
+                    offY = 0;
+                } else {
+                    drawW = targetW;
+                    drawH = img.height * (targetW / img.width);
+                    offX = 0;
+                    offY = (targetH - drawH) / 2;
+                }
+
+                ctx.fillStyle = '#09090b';
+                ctx.fillRect(0, 0, targetW, targetH);
+                ctx.filter = getCssFilterString();
+                ctx.drawImage(img, offX, offY, drawW, drawH);
+                ctx.filter = 'none';
+
+                const mime = format === 'png' ? 'image/png' : 'image/jpeg';
+                const dataUrl = canvas.toDataURL(mime, format === 'jpg' ? 0.95 : undefined);
+                const link = document.createElement('a');
+                link.href = dataUrl;
+                link.download = `ai-portrait-pro-9x16-${Date.now()}.${format}`;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                showToast(`Berhasil diunduh: ${format.toUpperCase()} (1080×1920)`, 'success');
+            };
+            img.src = state.currentResultUrl;
+        }
+        document.getElementById('downloadPngBtn').addEventListener('click', () => exportImage('png'));
+        document.getElementById('downloadJpgBtn').addEventListener('click', () => exportImage('jpg'));
+
+        // Save / Load / Delete My Presets (localStorage)
+        function loadPresetsFromStorage() {
+            try {
+                return JSON.parse(localStorage.getItem(PRESET_STORAGE_KEY) || '[]');
+            } catch {
+                return [];
+            }
+        }
+        function savePresetsToStorage(list) {
+            localStorage.setItem(PRESET_STORAGE_KEY, JSON.stringify(list));
+        }
+        function renderSavedPresets() {
+            const list = loadPresetsFromStorage();
+            const container = document.getElementById('savedPresetsList');
+            if (list.length === 0) {
+                container.innerHTML = '<div class="text-center text-xs text-zinc-500 py-6 border border-dashed border-zinc-800 rounded-xl">Belum ada preset favorit yang tersimpan.</div>';
+                return;
+            }
+            container.innerHTML = '';
+            list.forEach((p, idx) => {
+                const row = document.createElement('div');
+                row.className = 'flex items-center justify-between gap-2 bg-studio-850 border border-zinc-800 rounded-xl px-3 py-2.5';
+                row.innerHTML = `
+                    <div class="min-w-0">
+                        <p class="text-xs font-semibold text-zinc-100 truncate">${p.name}</p>
+                        <p class="text-[10px] text-zinc-400">Pria: ${p.manAgeMode === 'auto' ? 'Auto' : p.manAge + ' thn'} • Similarity: ${p.similarity}%</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                        <button type="button" data-load="${idx}" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[10px] font-semibold">Muat</button>
+                        <button type="button" data-del="${idx}" class="px-2 py-1 rounded-lg bg-zinc-800 hover:bg-rose-600 text-zinc-300 hover:text-white text-[10px] font-semibold">Hapus</button>
+                    </div>
+                `;
+                row.querySelector('[data-load]').addEventListener('click', () => {
+                    state.manAgeMode = p.manAgeMode;
+                    state.manAge = p.manAge;
+                    state.beardStyle = p.beardStyle;
+                    state.womanAgeMode = p.womanAgeMode;
+                    state.womanAge = p.womanAge;
+                    state.similarity = p.similarity;
+                    state.outfit = p.outfit;
+                    state.background = p.background;
+                    state.pose = p.pose;
+                    state.angle = p.angle;
+                    state.lens = p.lens;
+                    state.lighting = p.lighting;
+                    state.color = { ...p.color };
+                    if (p.manAgeMode === 'manual') setManAge(p.manAge);
+                    else manAgeAutoBtn.click();
+                    if (p.womanAgeMode === 'manual') setWomanAge(p.womanAge);
+                    else womanAgeAutoBtn.click();
+                    similaritySlider.value = p.similarity;
+                    similarityLabel.textContent = p.similarity >= 90 ? `Sangat Mirip (${p.similarity}%)` : `${p.similarity}%`;
+                    document.getElementById('gradeBrightness').value = state.color.brightness;
+                    document.getElementById('gradeContrast').value = state.color.contrast;
+                    document.getElementById('gradeWarmth').value = state.color.warmth;
+                    document.getElementById('gradeSaturation').value = state.color.saturation;
+                    applyColorGrading();
+                    updateAutoPrompt();
+                    showToast(`Preset "${p.name}" dimuat.`, 'success');
+                });
+                row.querySelector('[data-del]').addEventListener('click', () => {
+                    const updated = loadPresetsFromStorage().filter((_, i) => i !== idx);
+                    savePresetsToStorage(updated);
+                    renderSavedPresets();
+                    showToast('Preset dihapus.', 'info');
+                });
+                container.appendChild(row);
+            });
+        }
+        document.getElementById('savePresetBtn').addEventListener('click', () => {
+            const name = document.getElementById('presetNameInput').value.trim();
+            if (!name) {
+                showToast('Masukkan nama preset terlebih dahulu.', 'error');
+                return;
+            }
+            const list = loadPresetsFromStorage();
+            list.unshift({
+                name,
+                manAgeMode: state.manAgeMode,
+                manAge: state.manAge,
+                beardStyle: state.beardStyle,
+                womanAgeMode: state.womanAgeMode,
+                womanAge: state.womanAge,
+                similarity: state.similarity,
+                outfit: state.outfit,
+                background: state.background,
+                pose: state.pose,
+                angle: state.angle,
+                lens: state.lens,
+                lighting: state.lighting,
+                color: { ...state.color }
+            });
+            savePresetsToStorage(list);
+            document.getElementById('presetNameInput').value = '';
+            renderSavedPresets();
+            showToast(`Preset "${name}" tersimpan di browser.`, 'success');
+        });
+        renderSavedPresets();
+
+        // Reset All Settings
+        document.getElementById('btnResetAll').addEventListener('click', () => {
+            removeImage('face1');
+            removeImage('face2');
+            removeImage('product');
+            removeImage('outfitMan');
+            removeImage('outfitWoman');
+            stopStoryboardPreview();
+            document.getElementById('productNote').value = '';
+            document.getElementById('outfitManText').value = '';
+            document.getElementById('outfitWomanText').value = '';
+            document.getElementById('negativePrompt').value = '';
+            setManAge(28);
+            womanAgeAutoBtn.click();
+            document.getElementById('resetColorBtn').click();
+            updateAutoPrompt();
+            showToast('Semua pengaturan direset (Pria tetap default 28 tahun).', 'info');
+        });
+    </script>
+</body>
+</html>
